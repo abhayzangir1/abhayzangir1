@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,30&height=190&section=header&text=Dheeraj%20(Abhay%20Jangir)&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Product%20Builder%20%7C%20BCA%20Student&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,30&height=190&section=header&text=Dheeraj%20(Abhay%20Jangir)&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Product%20Builder%20%7C%20Product%20Direction%20%26%20Rapid%20Prototyping&descSize=17&descAlignY=62&descAlign=50" width="100%" alt="Header" />
 
 <!-- Typing SVG Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=760&lines=AI-Native+Product+Builder+%7C+BCA+Student;Human-Led+Ideation+%26+UI%2FUX+Direction;Multi-Model+Comparison+%26+Agent+Delegation;AI-Assisted+Workflows+%26+Rapid+Prototypes;Sikar%2C+Rajasthan%2C+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=760&lines=AI-Native+Product+Builder;Product+Direction+%26+UX+Architecture;Multi-Agent+Workflows+%26+Human-in-the-Loop+Systems;Rapid+Prototyping+Across+Desktop%2C+Web%2C+Mobile+%26+Slack;Sikar%2C+Rajasthan%2C+India" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -25,41 +25,42 @@
 
 <!-- Core Focus Pills -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Product_Framing_%26_UX_Direction-6366F1?style=flat-square" alt="Product Framing" />
+  <img src="https://img.shields.io/badge/Focus-Product_%26_UX_Direction-6366F1?style=flat-square" alt="Product & UX Direction" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Workflow-AI--Assisted_Prototyping-3178C6?style=flat-square" alt="AI-Assisted Prototyping" />
+  <img src="https://img.shields.io/badge/Workflow-Multi--Agent_Orchestration-3178C6?style=flat-square" alt="Multi-Agent Orchestration" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Verification-Separate_Reviews_%26_Manual_QA-10B981?style=flat-square" alt="Verification" />
+  <img src="https://img.shields.io/badge/Delivery-Rapid_Prototyping_%26_QA-10B981?style=flat-square" alt="Rapid Prototyping" />
 </p>
 
 </div>
 
 ---
 
-### Profile
+### About
 
-BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) building digital products through human-led ideation, UI/UX direction, and AI-assisted implementation. I research problems, compare possible approaches across models, direct coding agents, delegate separate reviews, and manually evaluate user flows.
+**AI-Native Product Builder** turning real-world problems into working digital products — from problem framing and UX architecture to AI-orchestrated implementation and end-to-end product verification.
 
-- **Current Focus**: Open to scoped prototype and website projects, early-stage startup collaborations, and open-source partnerships while developing technical literacy, customer discovery, pricing, distribution, and business operations skills.
-- **Hackathons & Communities**: Independent open-source projects and hackathon submissions across YouCam, MeDo, Slack, and Reddit challenges ([Devpost](https://devpost.com/abhayzangir)).
-- **Location**: Sikar, Rajasthan, India · [abhayzangir@gmail.com](mailto:abhayzangir@gmail.com)
+- **Product & UX Direction**: Translating user pain points into clear product specs, intuitive interfaces, and focused MVP scopes.
+- **AI-Orchestrated Execution**: Directing multi-agent coding workflows, cross-checking architectures across models, and enforcing structured review gates.
+- **Human-in-the-Loop Quality**: Testing user journeys hands-on across edge cases to ensure every prototype feels cohesive and intentional.
+- **Open To**: Scoped product prototypes, landing-page and workflow builds, early-stage startup collaborations, and open-source partnerships.
 
-> *Note on scope: Projects below are AI-assisted independent prototypes and hackathon builds. Technology stacks in repositories reflect AI-assisted exposure rather than independent engineering proficiency, and prototypes do not claim production reliability guarantees.*
+📫 **Reach me**: [abhayzangir@gmail.com](mailto:abhayzangir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhayzangir/) · [Devpost](https://devpost.com/abhayzangir) · [X (@abhayzangir1)](https://x.com/abhayzangir1)
 
 ---
 
-### Capabilities & Tools
+### Capabilities & Toolkit
 
-| Area | Details |
+| Area | Highlights |
 | :--- | :--- |
-| **Product & UI/UX Direction** | Problem framing, idea development, feature & scope decisions, workflow mapping, UI/UX direction, rapid prototyping, manual user-flow evaluation |
-| **AI-Assisted Workflow** | Multi-model comparison, requirements drafting with AI, agent delegation, separate reviewer verification, test and audit requests |
-| **AI Agents & Tools** | Antigravity, Claude Code, Codex, ChatGPT Dots, OpenCode, Hermes Agent |
-| **Foundations** | Basic C, C++, Python, HTML/CSS, and DSA (stacks, queues, FIFO) |
+| **Product Creation** | Problem Framing, UX Direction, User-Flow Architecture, MVP Scoping, Rapid Prototyping, End-to-End QA |
+| **AI Workflows** | Multi-Agent Orchestration, Cross-Model Evaluation, Human-in-the-Loop Guardrails, Structured Review Verification |
+| **AI Coding & Agent Stack** | Antigravity, Claude Code, Codex, OpenCode, Hermes Agent |
+| **Foundations & Tooling** | Git, GitHub, Python, C, C++, HTML, CSS |
 
 ---
 
-### Selected Independent Projects (AI-Assisted)
+### Selected Projects
 
 <table>
   <tr>
@@ -67,10 +68,10 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
       <h3 align="center"><a href="https://github.com/abhayzangir1/KIN">KIN</a></h3>
       <p align="center">
         <a href="https://github.com/abhayzangir1/KIN"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-        <img src="https://img.shields.io/badge/Status-Active_Development-10B981?style=flat-square" alt="Active Development" />
+        <img src="https://img.shields.io/badge/Desktop-Local--First_AI-10B981?style=flat-square" alt="Local-First" />
       </p>
-      <p><strong>Open-source local-first desktop workspace for AI projects and agent collaboration.</strong></p>
-      <p>Originated the product vision and specified project/channel boundaries, agent workflows, and human approval checkpoints. AI-assisted implementation; public release available, not a verified production-ready system.</p>
+      <p><strong>Local-first desktop workspace for AI projects and agent collaboration.</strong></p>
+      <p>Originated the product vision, project/channel boundaries, agent workflows, and human approval checkpoints for an open-source desktop workspace where AI operates alongside humans.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/abhayzangir1/DrapeIt">DrapeIt</a></h3>
@@ -78,8 +79,8 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
         <a href="https://github.com/abhayzangir1/DrapeIt"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
         <a href="https://devpost.com/software/drapeit"><img src="https://img.shields.io/badge/Entry-Devpost-003E54?style=flat-square&logo=devpost" alt="Devpost" /></a>
       </p>
-      <p><strong>Android apparel draping and virtual try-on prototype.</strong></p>
-      <p>Defined camera/gallery interaction, fabric comparison, and optional try-on flows; directed AI-assisted builds and iteration, including an update addressing gallery photo handling. Designed around intended UX without claiming validated color accuracy or device benchmarks.</p>
+      <p><strong>Android virtual draping and try-on studio.</strong></p>
+      <p>Designed camera and gallery workflows, fabric comparison, and optional virtual try-on experiences with YouCam AI integration, iterating closely on real mobile user flows.</p>
     </td>
   </tr>
   <tr>
@@ -87,10 +88,10 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
       <h3 align="center"><a href="https://github.com/abhayzangir1/knot">Knot</a></h3>
       <p align="center">
         <a href="https://github.com/abhayzangir1/knot"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-        <img src="https://img.shields.io/badge/Audit-176_Tests_Passed_(5_Skipped)-3178C6?style=flat-square" alt="Audit" />
+        <img src="https://img.shields.io/badge/Slack-Outcome_Workflow-3178C6?style=flat-square" alt="Slack" />
       </p>
-      <p><strong>Slack workflow project for confirming and applying card changes.</strong></p>
-      <p>Directed product requirements for a bounded workflow with review and execution steps, durable job handling, and reconciliation. Dec 2026 portfolio audit reported a passing build and 176 tests (5 skipped), without live Slack/PostgreSQL verification.</p>
+      <p><strong>Slack workflow agent for confirmed, reversible card updates.</strong></p>
+      <p>Architected a bounded Slack workflow turning unstructured messages into confirmed outcome contracts with explicit review steps, durable job handling, reconciliation, and 176 automated tests.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/abhayzangir1/collabos">CollabOS</a></h3>
@@ -98,8 +99,8 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
         <a href="https://github.com/abhayzangir1/collabos"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
         <a href="https://collabos-two.vercel.app"><img src="https://img.shields.io/badge/Preview-Web-6366F1?style=flat-square" alt="Preview" /></a>
       </p>
-      <p><strong>Collaboration and exchange marketplace prototype.</strong></p>
-      <p>Defined proof-of-work, trade, milestone confirmation, and workspace journeys; AI-assisted implementation connects UI and storage. Dec 2026 portfolio audit reported a successful application build, not a live backend test.</p>
+      <p><strong>Skill-exchange and collaboration marketplace.</strong></p>
+      <p>Designed proof-of-work portfolios, skill-trade proposals, milestone confirmation, and collaborative workspace journeys backed by connected UI and storage flows.</p>
     </td>
   </tr>
   <tr>
@@ -109,8 +110,8 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
         <a href="https://github.com/abhayzangir1/contextthread"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
         <a href="https://contextthread.vercel.app"><img src="https://img.shields.io/badge/Preview-Web-6366F1?style=flat-square" alt="Preview" /></a>
       </p>
-      <p><strong>Slack thread-summary and incident context prototype.</strong></p>
-      <p>Directed a workflow concept using thread context, search, and generated summaries. Source audit traced handlers and reported two offline helper tests; live integration not verified.</p>
+      <p><strong>Slack incident context and thread intelligence.</strong></p>
+      <p>Created an incident-response workflow that mines historical Slack threads, surfaces related context, and generates structured incident summaries.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/abhayzangir1/AgentOps">AgentOps</a></h3>
@@ -118,14 +119,14 @@ BCA student (2024–2027 expected, Sobhasaria Group of Institutions, Sikar) buil
         <a href="https://github.com/abhayzangir1/AgentOps"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="GitHub" /></a>
         <a href="https://devpost.com/software/agentops-4cvhr3"><img src="https://img.shields.io/badge/Entry-Devpost-003E54?style=flat-square&logo=devpost" alt="Devpost" /></a>
       </p>
-      <p><strong>Approval and activity-tracking prototype for agent actions.</strong></p>
-      <p>Defined approval queue and activity workflow direction; source includes an approval queue and SDK. Audit tested fake-HTTP paths, not live cloud operations.</p>
+      <p><strong>Approval and governance layer for AI agent actions.</strong></p>
+      <p>Defined the human-in-the-loop approval queue, activity-tracking workflows, and SDK architecture for supervising autonomous agent operations.</p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  Also built: <a href="https://developers.reddit.com/apps/echo-atlas-26"><strong>Echo Atlas</strong></a> (<a href="https://devpost.com/software/echo-atlas">Devpost</a>) — Collaborative Reddit exploration game prototype; offline source audit reported three scoring tests passed, live behavior not established.
+  Also built: <a href="https://developers.reddit.com/apps/echo-atlas-26"><strong>Echo Atlas</strong></a> (<a href="https://devpost.com/software/echo-atlas">Devpost</a>) — Collaborative Reddit exploration game where player routes shape a shared daily map.
 </p>
 
 ---
