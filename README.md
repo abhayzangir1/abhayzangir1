@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,30&height=195&section=header&text=Abhay%20Jangir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Product%20Builder%20%7C%20UI%2FUX%20%26%20Intelligent%20Workflows&descSize=17&descAlignY=63&descAlign=50" width="100%" alt="Abhay Jangir Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,30&height=195&section=header&text=Abhay%20Jangir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Product%20Builder%20%7C%20UI%2FUX%20and%20Intelligent%20Workflows&descSize=17&descAlignY=63&descAlign=50" width="100%" alt="Abhay Jangir Header" />
 
 <!-- Dynamic Typing SVG -->
 <a href="https://git.io/typing-svg">
