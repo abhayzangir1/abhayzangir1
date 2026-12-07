@@ -1,28 +1,32 @@
 # Hi, I'm Abhay.
 
-**AI-Native Product Builder** — exploring the intersection of product thinking, digital experiences and intelligent workflows.
+**AI-Native Product Builder** — crafting digital products, intuitive interfaces, and intelligent workflows.
 
-I enjoy taking an idea from a rough concept to something people can actually interact with. I shape product direction, imagine interfaces, coordinate AI-assisted development and refine the experience through structured reviews and hands-on use.
+I take ideas from early concept to working software — shaping product direction, designing user experiences, and shipping fast with AI. I focus on turning complex capabilities into tools that feel clear, practical, and genuinely useful.
 
-## What I'm building
+## What I'm Building
 
-| Project | The idea |
+| Project | Focus |
 |---|---|
-| [KIN](https://github.com/abhayzangir1/KIN) | A local-first desktop workspace built around collaborative AI agents, projects and human oversight. In active development. |
-| [Knot](https://github.com/abhayzangir1/knot) | A Slack workflow that brings confirmation and execution into a single experience. |
-| [DrapeIt](https://github.com/abhayzangir1/DrapeIt) | A mobile apparel discovery and virtual try-on prototype. |
-| [CollabOS](https://github.com/abhayzangir1/collabos) | A collaboration marketplace prototype centered on proof of work, exchange and milestones. |
-| [AgentOps](https://github.com/abhayzangir1/AgentOps) | A prototype exploring human oversight of AI agent actions. |
-| [ContextThread](https://github.com/abhayzangir1/contextthread) | A Slack prototype for turning conversation context into useful summaries. |
+| [**KIN**](https://github.com/abhayzangir1/KIN) | Local-first desktop workspace bringing projects, multi-agent collaboration, and human oversight into one environment. |
+| [**DrapeIt**](https://github.com/abhayzangir1/DrapeIt) | Android virtual draping and try-on studio combining real-time fabric comparison with AI-powered styling. |
+| [**Knot**](https://github.com/abhayzangir1/knot) | Confirmation-led Slack workflow that turns team messages into reviewed, reversible card updates. |
+| [**CollabOS**](https://github.com/abhayzangir1/collabos) | Skill-exchange and collaboration marketplace built around proof of work, agreements, and shared milestones. |
+| [**AgentOps**](https://github.com/abhayzangir1/AgentOps) | Governance and approval layer for supervising autonomous AI agent actions with clear human checkpoints. |
+| [**ContextThread**](https://github.com/abhayzangir1/contextthread) | Slack incident-intelligence workflow that surfaces historical thread context and structured summaries. |
 
-## How I create
+*Also built: [**Echo Atlas**](https://developers.reddit.com/apps/echo-atlas-26) ([Devpost](https://devpost.com/software/echo-atlas)) — Collaborative Reddit exploration game where player routes shape a shared daily map.*
 
-**Discover → Imagine → Shape → Build with AI → Refine**
+## How I Build
 
-I'm interested in products that make complex tasks feel intuitive, in AI as a creative and execution partner, and in the possibilities of agent-powered software. My projects are independent, AI-assisted creations and experiments in open-source development.
+**Problem → Experience → Architecture → Ship → Iterate**
 
-## Where I'm headed
+- **Product & UX Direction**: Framing the real problem, cutting noise, and designing interfaces people immediately understand.
+- **AI-Native Execution**: Orchestrating modern coding agents and models to move rapidly from concept to interactive software.
+- **Intentional Quality**: Pressure-testing user flows, edge cases, and failure states so products hold up in real use.
 
-I'm exploring how to turn useful ideas into sustainable products and businesses. Open to startup collaborations, product experiments and open-source partnerships.
+## What's Next
 
-[LinkedIn](https://www.linkedin.com/in/abhayzangir/) · [Devpost](https://devpost.com/abhayzangir) · [X](https://x.com/abhayzangir1)
+Exploring how useful software becomes sustainable products and businesses. Open to startup collaborations, scoped product builds, and open-source partnerships.
+
+[LinkedIn](https://www.linkedin.com/in/abhayzangir/) · [Devpost](https://devpost.com/abhayzangir) · [X](https://x.com/abhayzangir1) · [Email](mailto:abhayzangir@gmail.com)
